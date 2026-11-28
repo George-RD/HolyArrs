@@ -304,29 +304,28 @@ func (s *Searcher) HandleSeason(ctx context.Context, r *jobs.Run) error {
 		}
 		found, answered = append(found, more...), max(answered, n)
 	}
-	// Fallback Sources are asked only when the others gave no Release that
-	// passes for any episode or none of them answered. Episodes a pack does
-	// not cover are searched one by one afterwards, and those searches ask
-	// the fallback Sources again for what is still missing.
-	if s.hasFallback(ctx) {
-		need := answered == 0
-		if !need {
+	// A Source of a later tier is asked only when the lower tiers gave no
+	// Release that passes for any episode or none of them answered.
+	// Episodes a pack does not cover are searched one by one afterwards,
+	// and those searches walk the tiers again for what is still missing.
+	for _, tier := range s.laterTiers(ctx) {
+		if answered > 0 {
 			_, pre, err := s.judgeShow(ctx, set, dedupe(found), hand, skipGate, s.showRules(ctx))
 			if err != nil {
 				return err
 			}
-			need = !anyPassed(pre)
-		}
-		if need {
-			fb, err := s.askFallback(ctx, r, sq, hand, true, ti, ver.ID, set.pr.Body.Tags)
-			if err != nil {
-				return err
+			if anyPassed(pre) {
+				break
 			}
-			found = append(found, fb.found...)
-			failures = append(failures, fb.failures...)
-			skipped = append(skipped, fb.skipped...)
-			answered += fb.answered
 		}
+		more, err := s.askTier(ctx, r, sq, tier, hand, true, ti, ver.ID, set.pr.Body.Tags)
+		if err != nil {
+			return err
+		}
+		found = append(found, more.found...)
+		failures = append(failures, more.failures...)
+		skipped = append(skipped, more.skipped...)
+		answered += more.answered
 	}
 	if reason, data, ok, failed := noAnswer(failures, answered, skipped); ok {
 		rest(reason)

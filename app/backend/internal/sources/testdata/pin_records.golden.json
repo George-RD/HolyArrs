@@ -56,7 +56,7 @@
       "feed": true,
       "auto_search": true,
       "hand_search": true,
-      "fallback": false
+      "tier": 0
     },
     "Kinds": [
       "movie",

@@ -37,7 +37,7 @@ func (s *Searcher) askAll(ctx context.Context, r *jobs.Run, q Query, hand, tv bo
 	every := slices.Clone(srcs)
 	srcs = slices.DeleteFunc(srcs, func(src domain.Source) bool {
 		// Untagged Sources are no part of a search kept to tagged ones; nothing is said about them.
-		return src.State == "disabled" || cp.only && len(src.Tags) == 0 || src.Format == "rss" || hand && !src.UseFor.HandSearch || !hand && !src.UseFor.AutoSearch || src.UseFor.Fallback != q.fallback || tv && !handlesTV(src) || q.Music && !handlesMusic(src) || !tv && !q.Music && !handlesMovies(src)
+		return src.State == "disabled" || cp.only && len(src.Tags) == 0 || src.Format == "rss" || hand && !src.UseFor.HandSearch || !hand && !src.UseFor.AutoSearch || src.UseFor.Tier != q.tier || tv && !handlesTV(src) || q.Music && !handlesMusic(src) || !tv && !q.Music && !handlesMovies(src)
 	})
 	if cp.only && !slices.ContainsFunc(srcs, func(src domain.Source) bool {
 		return cp.takes(src.Tags, ruleTags) && mediafiles.RulesTakeSource(src.Tags, ruleTags) && !pausedNow(src, now)

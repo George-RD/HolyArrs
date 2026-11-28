@@ -86,7 +86,7 @@
 	"sources.uses.auto": "kendiliğinden arar",
 	"sources.uses.feed": "en yenilerin listesi",
 	"sources.uses.hand": "elle arama",
-	"sources.uses.fallback": "yalnızca diğerleri bir şey bulamazsa",
+	"sources.uses.tier": "katman {n}",
 	"sources.uses.none": "kullanılmıyor",
 	"sources.bridge.removeTitle": "{name} kaldırılsın mı?",
 	"sources.bridge.find": "Ağımda {name} bul",

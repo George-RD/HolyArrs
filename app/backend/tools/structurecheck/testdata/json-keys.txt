@@ -686,7 +686,6 @@ failed_downloads
 failure_count
 failures
 failures_24h
-fallback
 family
 fans
 fd

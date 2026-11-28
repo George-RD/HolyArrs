@@ -713,6 +713,9 @@ func (h *handler) putIndexer(w http.ResponseWriter, r *http.Request) {
 			return
 		}
 	}
+	// The old apps have no search tier, so a pushed indexer keeps the one
+	// set here.
+	p.use.Tier = src.UseFor.Tier
 	keySame := h.keySame(ctx, src, p)
 	if name == src.Name && p.format == src.Format && p.url == src.URL && slices.Equal(p.cats, sortedInts(src.Categories[kind])) &&
 		(p.seeders == nil || src.MinSeeders != nil && *p.seeders == *src.MinSeeders) && p.priority == src.Priority && p.use == src.UseFor &&

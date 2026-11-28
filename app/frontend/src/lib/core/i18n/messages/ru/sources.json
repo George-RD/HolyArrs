@@ -86,7 +86,7 @@
 	"sources.uses.auto": "ищет сам",
 	"sources.uses.feed": "список новейшего",
 	"sources.uses.hand": "поиск вручную",
-	"sources.uses.fallback": "только если другие ничего не нашли",
+	"sources.uses.tier": "уровень {n}",
 	"sources.uses.none": "не используется",
 	"sources.bridge.removeTitle": "Удалить {name}?",
 	"sources.bridge.find": "Найти {name} в моей сети",

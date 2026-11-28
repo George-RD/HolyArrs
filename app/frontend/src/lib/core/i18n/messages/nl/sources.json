@@ -86,7 +86,7 @@
 	"sources.uses.auto": "zoekt zelf",
 	"sources.uses.feed": "lijst met het nieuwste",
 	"sources.uses.hand": "met de hand zoeken",
-	"sources.uses.fallback": "alleen als de andere niets vinden",
+	"sources.uses.tier": "niveau {n}",
 	"sources.uses.none": "niet gebruikt",
 	"sources.bridge.removeTitle": "{name} verwijderen?",
 	"sources.bridge.find": "{name} zoeken in mijn netwerk",

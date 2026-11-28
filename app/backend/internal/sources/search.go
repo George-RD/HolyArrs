@@ -390,27 +390,27 @@ func (s *Searcher) Handle(ctx context.Context, r *jobs.Run) error {
 			}
 			all, answered = append(all, more...), max(answered, n)
 		}
-		// Fallback Sources are asked only when the others gave no Release
-		// that passes or none of them answered; their Releases are then
-		// judged with the others'. Without a fallback Source nothing changes.
-		if s.hasFallback(ctx) {
-			need := answered == 0
-			if !need {
+		// A Source of a later tier is asked only when the lower tiers gave
+		// no Release that passes or none of them answered; its Releases are
+		// then judged with the others'. With every Source on tier 0 nothing
+		// changes.
+		for _, tier := range s.laterTiers(ctx) {
+			if answered > 0 {
 				if err := judge(dedupe(all)); err != nil {
 					return err
 				}
-				need = !anyPassed(vs)
-			}
-			if need {
-				fb, err := s.askFallback(ctx, r, q, handSearch, isShow, ti, c.ver.ID, c.pr.Body.Tags)
-				if err != nil {
-					return err
+				if anyPassed(vs) {
+					break
 				}
-				all = append(all, fb.found...)
-				failures = append(failures, fb.failures...)
-				skipped = append(skipped, fb.skipped...)
-				answered += fb.answered
 			}
+			more, err := s.askTier(ctx, r, q, tier, handSearch, isShow, ti, c.ver.ID, c.pr.Body.Tags)
+			if err != nil {
+				return err
+			}
+			all = append(all, more.found...)
+			failures = append(failures, more.failures...)
+			skipped = append(skipped, more.skipped...)
+			answered += more.answered
 		}
 
 		if reason, data, ok, failed := noAnswer(failures, answered, skipped); ok {

@@ -86,7 +86,7 @@
 	"sources.uses.auto": "otsib ise",
 	"sources.uses.feed": "uusimate nimekiri",
 	"sources.uses.hand": "käsitsi otsing",
-	"sources.uses.fallback": "ainult siis, kui teised midagi ei leia",
+	"sources.uses.tier": "tase {n}",
 	"sources.uses.none": "ei kasutata",
 	"sources.bridge.removeTitle": "Kas eemaldada {name}?",
 	"sources.bridge.find": "Otsi {name} minu võrgust",

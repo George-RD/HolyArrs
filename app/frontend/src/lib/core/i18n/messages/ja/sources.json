@@ -86,7 +86,7 @@
 "sources.uses.auto": "自動で検索",
 "sources.uses.feed": "新着リスト",
 "sources.uses.hand": "手動で検索",
-"sources.uses.fallback": "ほかで見つからないときだけ",
+"sources.uses.tier": "ティア {n}",
 "sources.uses.none": "未使用",
 "sources.bridge.removeTitle": "{name} を削除しますか？",
 	"sources.bridge.find": "ネットワーク上の {name} を探す",

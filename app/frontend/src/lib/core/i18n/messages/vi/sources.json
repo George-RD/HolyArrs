@@ -86,7 +86,7 @@
 	"sources.uses.auto": "tự tìm kiếm",
 	"sources.uses.feed": "danh sách mới nhất",
 	"sources.uses.hand": "tìm thủ công",
-	"sources.uses.fallback": "chỉ khi các nguồn khác không tìm thấy gì",
+	"sources.uses.tier": "tầng {n}",
 	"sources.uses.none": "không dùng",
 	"sources.bridge.removeTitle": "Gỡ {name}?",
 	"sources.bridge.find": "Tìm {name} trong mạng của tôi",

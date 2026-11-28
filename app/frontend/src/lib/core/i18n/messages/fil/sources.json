@@ -86,7 +86,7 @@
 	"sources.uses.auto": "kusang naghahanap",
 	"sources.uses.feed": "listahan ng pinakabago",
 	"sources.uses.hand": "manu-manong paghahanap",
-	"sources.uses.fallback": "kapag walang nahanap ang iba lamang",
+	"sources.uses.tier": "antas {n}",
 	"sources.uses.none": "hindi ginagamit",
 	"sources.bridge.removeTitle": "Alisin ang {name}?",
 	"sources.bridge.find": "Hanapin ang {name} sa network ko",

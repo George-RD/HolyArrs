@@ -86,7 +86,7 @@
 	"sources.uses.auto": "magától keres",
 	"sources.uses.feed": "legújabbak listája",
 	"sources.uses.hand": "kézi keresés",
-	"sources.uses.fallback": "csak ha a többiek nem találnak semmit",
+	"sources.uses.tier": "{n}. szint",
 	"sources.uses.none": "nincs használatban",
 	"sources.bridge.removeTitle": "Eltávolítod: {name}?",
 	"sources.bridge.find": "{name} keresése a hálózatomon",

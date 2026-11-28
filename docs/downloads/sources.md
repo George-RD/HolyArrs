@@ -108,9 +108,9 @@ More in [Troubleshooting](../../help/troubleshooting/).
 | Setting | What it does | Default | Change it when |
 |---|---|---|---|
 | Use it for | **Newest list** reads new Releases now and then. **Automatic searches** lets HolyArrs ask it on its own. **Choose a release** lets you ask it from a title page. RSS only does the newest list | | A Source is slow or noisy |
-| Only when the others find nothing | It is left out of a movie, episode or season search until the other Sources give no Release that passes the Pick rules, or none of them answers. Then it is asked with the same search and its Releases are judged with the others'. The newest list, if on, still reads it, and music searches leave it out | Off | A free or capped account you want to spend only on what the others lack |
 | Media | Which kinds of title it is asked about: movies, TV shows, music | | A site carries one kind only |
 | Priority | 1 to 50. Lower is asked first and wins ties between equal Releases | 25 | You trust one Source more |
+| Search tier | 0 to 9. Tier 0 is asked first. A higher tier is left out of a movie, episode or season search until every lower tier gives no Release that passes the Pick rules, or none of them answers. Then it is asked with the same search and its Releases are judged with the others'. The newest list, if on, still reads it, music searches leave it out, and Prowlarr's sync keeps the tier you set | 0 | A free or capped account you want to spend only on what the others lack, or a torrent site you want only as a last resort |
 | Fewest seeders | Torrents with fewer seeders are skipped | 1 | You want healthier torrents |
 | Tags | Only titles with a matching tag use it. Empty means all titles | Empty | A Source is for some titles only |
 | Send downloads to | Every Release chosen from this Source goes only to this Downloader, whatever the title's tags. If that Downloader is paused or down, the download waits and never goes to another one. If it is removed, the Source goes back to any Downloader and its settings say so | Any Downloader | Private trackers that must use their own torrent app |

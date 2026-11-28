@@ -86,7 +86,7 @@
 	"sources.uses.auto": "自動搜尋",
 	"sources.uses.feed": "最新清單",
 	"sources.uses.hand": "手動搜尋",
-	"sources.uses.fallback": "僅在其他來源都找不到時",
+	"sources.uses.tier": "層級 {n}",
 	"sources.uses.none": "未使用",
 	"sources.bridge.removeTitle": "要移除 {name} 嗎？",
 	"sources.bridge.find": "在我的網路中尋找 {name}",

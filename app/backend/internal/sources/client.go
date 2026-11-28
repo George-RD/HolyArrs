@@ -499,9 +499,8 @@ type Query struct {
 	Album  string
 	// feed asks a built-in site for its newest releases.
 	feed bool
-	// fallback asks only the Sources marked fallback; without it they are
-	// left out (see askFallback).
-	fallback bool
+	// tier asks only the Sources of this search tier (see askTier).
+	tier int
 	// drops, when set, counts the id answers a Source sent that were not
 	// for the title, by Source name.
 	drops *dropTally

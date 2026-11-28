@@ -61,10 +61,11 @@ type SourceUse struct {
 	Feed       bool `json:"feed"`
 	AutoSearch bool `json:"auto_search"`
 	HandSearch bool `json:"hand_search"`
-	// Fallback keeps the Source out of a search until the other Sources
-	// gave no Release that passes, or none of them answered. A Source with
-	// few searches a day then spends them only where the others had nothing.
-	Fallback bool `json:"fallback"`
+	// Tier orders Sources within a search: those on tier 0 are asked
+	// first, and a higher tier is asked only when every lower tier gave no
+	// Release that passes, or none of them answered. A Source with few
+	// searches a day then spends them only where the others had nothing.
+	Tier int `json:"tier"`
 }
 
 // SourceLimits caps how hard a Source is used.

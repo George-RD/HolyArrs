@@ -3,6 +3,7 @@ package arrapi
 import (
 	"bytes"
 	"context"
+	"database/sql"
 	"encoding/json"
 	"io"
 	"net/http/httptest"
@@ -13,6 +14,7 @@ import (
 	"strings"
 	"testing"
 
+	"github.com/HolyArrs/holyarrs/app/backend/internal/core/database"
 	domain "github.com/HolyArrs/holyarrs/app/backend/internal/core/model"
 	"github.com/HolyArrs/holyarrs/app/backend/internal/core/secrets"
 	"github.com/HolyArrs/holyarrs/app/backend/internal/core/webserver"
@@ -234,6 +236,29 @@ func TestIndexerWriteTellsTheApp(t *testing.T) {
 	body["name"] = "Lab Tracker renamed"
 	if rec = send("PUT", "/sonarr/api/v3/indexer/"+id+"?forceSave=true", body); rec.Code != 202 || len(saved) != 2 {
 		t.Fatalf("put: %d %s saved %v", rec.Code, rec.Body, saved)
+	}
+	// A search tier set in HolyArrs survives Prowlarr's next full sync: the
+	// old apps send no tier, so an unchanged push writes nothing and a
+	// changed one keeps it.
+	tierOf := func() int {
+		var src domain.Source
+		if err := database.Get(ctx, st.Read(), "sources", made.ID, &src); err != nil {
+			t.Fatal(err)
+		}
+		return src.UseFor.Tier
+	}
+	if err := st.Write(ctx, func(tx *sql.Tx) error {
+		_, err := tx.Exec(`UPDATE sources SET use_for = json_set(use_for, '$.tier', 2) WHERE id = ?`, made.ID)
+		return err
+	}); err != nil {
+		t.Fatal(err)
+	}
+	if rec = send("PUT", "/sonarr/api/v3/indexer/"+id+"?forceSave=true", body); rec.Code != 202 || len(saved) != 2 || tierOf() != 2 {
+		t.Fatalf("unchanged put: %d saved %v tier %d", rec.Code, saved, tierOf())
+	}
+	body["priority"] = 30.0
+	if rec = send("PUT", "/sonarr/api/v3/indexer/"+id+"?forceSave=true", body); rec.Code != 202 || len(saved) != 3 || tierOf() != 2 {
+		t.Fatalf("changed put: %d saved %v tier %d", rec.Code, saved, tierOf())
 	}
 	if len(removed) != 0 {
 		t.Fatalf("removed too early: %v", removed)

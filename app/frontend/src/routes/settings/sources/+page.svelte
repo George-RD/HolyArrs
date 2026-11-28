@@ -253,7 +253,6 @@
 				{#if form.format !== 'rss'}
 					<label class="checkline"><input type="checkbox" bind:checked={form.auto_search} /><span><b>{t('settings.sources.auto')}</b></span></label>
 					<label class="checkline"><input type="checkbox" bind:checked={form.hand_search} /><span><b>{t('settings.sources.hand')}</b></span></label>
-					<label class="checkline"><input type="checkbox" bind:checked={form.fallback} /><span><b>{t('settings.sources.fallback')}</b><br /><span class="hint">{t('settings.sources.fallbackHint')}</span></span></label>
 				{/if}
 			</fieldset>
 			<fieldset class="group">
@@ -266,6 +265,11 @@
 				<Field id="so-prio" label={t('settings.sources.priority')} hint={t('settings.sources.priorityHint')}>
 					<input id="so-prio" class="input" type="number" min="1" max="50" bind:value={form.priority} />
 				</Field>
+				{#if form.format !== 'rss'}
+					<Field id="so-tier" label={t('settings.sources.tier')} hint={t('settings.sources.tierHint')}>
+						<input id="so-tier" class="input" type="number" min="0" max="9" bind:value={form.tier} />
+					</Field>
+				{/if}
 				{#if form.protocol === 'torrent'}
 					<Field id="so-seed" label={t('settings.sources.seeders')}>
 						<input id="so-seed" class="input" type="number" min="0" bind:value={form.min_seeders} />

@@ -40,6 +40,7 @@ var (
 	ErrLimits           = errors.New("limits must be 0 or more: searches_per_window up to 10000, window_seconds up to 7 days, gap_ms up to 10 minutes, timeout_ms up to 5 minutes")
 	ErrKinds            = errors.New("kinds may be movie, tv and music")
 	ErrUse              = errors.New("an rss Source can only be used for the feed; it cannot search")
+	ErrTier             = errors.New("use_for.tier must be 0 to 9")
 	ErrProxy            = errors.New("the proxy must look like http://host:port, https://host:port or socks5://host:port")
 	ErrKeyAgain         = errors.New("the address changed to another host; type the key again so it is never sent to a new host by itself")
 	ErrProxyAgain       = errors.New("the proxy changed to another host or name; type its password again")
@@ -631,6 +632,9 @@ func fill(in Input, src *domain.Source, isNew bool) (key, proxyPass string, err 
 	}
 	if src.Format == "rss" && (src.UseFor.AutoSearch || src.UseFor.HandSearch) {
 		return "", "", ErrUse
+	}
+	if src.UseFor.Tier < 0 || src.UseFor.Tier > MaxTier {
+		return "", "", ErrTier
 	}
 	if in.Kinds != nil {
 		for _, k := range in.Kinds {

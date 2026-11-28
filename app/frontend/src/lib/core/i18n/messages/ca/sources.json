@@ -86,7 +86,7 @@
 	"sources.uses.auto": "cerca per si sola",
 	"sources.uses.feed": "llista del més nou",
 	"sources.uses.hand": "cerca a mà",
-	"sources.uses.fallback": "només quan els altres no troben res",
+	"sources.uses.tier": "nivell {n}",
 	"sources.uses.none": "no s'utilitza",
 	"sources.bridge.removeTitle": "Vols eliminar {name}?",
 	"sources.bridge.find": "Cerca {name} a la meva xarxa",

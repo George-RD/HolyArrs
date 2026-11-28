@@ -86,7 +86,7 @@
 	"sources.uses.auto": "szuka samo",
 	"sources.uses.feed": "lista najnowszych",
 	"sources.uses.hand": "wyszukiwanie ręczne",
-	"sources.uses.fallback": "tylko gdy inne nic nie znajdą",
+	"sources.uses.tier": "poziom {n}",
 	"sources.uses.none": "nieużywane",
 	"sources.bridge.removeTitle": "Usunąć {name}?",
 	"sources.bridge.find": "Znajdź {name} w mojej sieci",
