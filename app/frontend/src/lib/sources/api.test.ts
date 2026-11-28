@@ -41,13 +41,16 @@ describe('sources', () => {
 	it('lists what a Source is used for', () => {
 		expect(uses(saved)).toBe('newest list · search by hand');
 		expect(uses({ use_for: { feed: false, auto_search: false, hand_search: false } })).toBe('not used');
+		expect(uses({ use_for: { feed: false, auto_search: true, hand_search: false, fallback: true } })).toBe('searches on its own · only when others find nothing');
+		expect(uses({ use_for: { feed: true, auto_search: false, hand_search: false, fallback: true } })).toBe('newest list');
 	});
 
 	it('round-trips a saved Source through the form', () => {
 		const b = formBody(formFrom(saved));
 		expect(b.api_key).toBe('••••••••');
 		expect(b.limits).toEqual({ searches_per_window: 100, window_seconds: 7200, gap_ms: 0, timeout_ms: 15000 });
-		expect(b.use_for).toEqual({ feed: true, auto_search: false, hand_search: true });
+		expect(b.use_for).toEqual({ feed: true, auto_search: false, hand_search: true, fallback: false });
+		expect(formBody(formFrom({ ...saved, use_for: { ...saved.use_for, fallback: true } })).use_for).toMatchObject({ fallback: true });
 		expect(b.priority).toBe(10);
 		expect(b.proxy).toBe('socks5://me@10.0.0.2:1080');
 	});
@@ -78,7 +81,7 @@ describe('sources', () => {
 		const f = { ...emptyForm(), name: ' Feed ', format: 'rss' as const, url: 'https://x/rss?passkey=1' };
 		const b = formBody(f);
 		expect(b.name).toBe('Feed');
-		expect(b.use_for).toEqual({ feed: true, auto_search: false, hand_search: false });
+		expect(b.use_for).toEqual({ feed: true, auto_search: false, hand_search: false, fallback: false });
 	});
 
 	it('drops seeders for usenet', () => {

@@ -26,6 +26,8 @@
 	"settings.sources.newest": "Naujausių sąrašas",
 	"settings.sources.auto": "Automatinės paieškos",
 	"settings.sources.hand": "Leidimo pasirinkimas",
+	"settings.sources.fallback": "Tik kai kiti nieko neranda",
+	"settings.sources.fallbackHint": "Klausiama tik tada, kai kiti šaltiniai neturi tinkamo leidimo arba neatsako. Taupo mažą dienos limitą.",
 	"settings.sources.media": "Medija",
 	"settings.sources.movies": "Filmai",
 	"settings.sources.tvShows": "TV serialai",

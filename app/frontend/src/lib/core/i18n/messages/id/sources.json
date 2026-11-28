@@ -86,6 +86,7 @@
 	"sources.uses.auto": "mencari sendiri",
 	"sources.uses.feed": "daftar terbaru",
 	"sources.uses.hand": "cari manual",
+	"sources.uses.fallback": "hanya jika yang lain tidak menemukan apa pun",
 	"sources.uses.none": "tidak dipakai",
 	"sources.bridge.removeTitle": "Hapus {name}?",
 	"sources.bridge.find": "Cari {name} di jaringan saya",

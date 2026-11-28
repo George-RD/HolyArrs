@@ -26,6 +26,8 @@
 	"settings.sources.newest": "فهرست جدیدترین‌ها",
 	"settings.sources.auto": "جستجوهای خودکار",
 	"settings.sources.hand": "انتخاب ریلیز",
+	"settings.sources.fallback": "فقط وقتی بقیه چیزی پیدا نکنند",
+	"settings.sources.fallbackHint": "فقط وقتی پرسیده می‌شود که منابع دیگر ریلیز قابل‌قبولی ندارند یا پاسخ نمی‌دهند. سهمیهٔ روزانهٔ کوچک را حفظ می‌کند.",
 	"settings.sources.media": "رسانه",
 	"settings.sources.movies": "فیلم‌ها",
 	"settings.sources.tvShows": "سریال‌ها",

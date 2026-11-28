@@ -86,6 +86,7 @@
 	"sources.uses.auto": "sam traži",
 	"sources.uses.feed": "popis najnovijih",
 	"sources.uses.hand": "ručna pretraga",
+	"sources.uses.fallback": "samo kad ostali ništa ne nađu",
 	"sources.uses.none": "ne koristi se",
 	"sources.bridge.removeTitle": "Ukloniti {name}?",
 	"sources.bridge.find": "Pronađi {name} na mojoj mreži",

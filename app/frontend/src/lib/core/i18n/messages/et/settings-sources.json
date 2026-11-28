@@ -26,6 +26,8 @@
 	"settings.sources.newest": "Uusimate nimekiri",
 	"settings.sources.auto": "Automaatsed otsingud",
 	"settings.sources.hand": "Vali väljalase",
+	"settings.sources.fallback": "Ainult siis, kui teised midagi ei leia",
+	"settings.sources.fallbackHint": "Küsitakse ainult siis, kui teistel allikatel pole sobivat väljalaset või nad ei vasta. Säästab väikest päevalimiiti.",
 	"settings.sources.media": "Meedia",
 	"settings.sources.movies": "Filmid",
 	"settings.sources.tvShows": "Telesarjad",

@@ -86,6 +86,7 @@
 	"sources.uses.auto": "søger af sig selv",
 	"sources.uses.feed": "nyeste liste",
 	"sources.uses.hand": "søg i hånden",
+	"sources.uses.fallback": "kun når de andre intet finder",
 	"sources.uses.none": "bruges ikke",
 	"sources.bridge.removeTitle": "Fjern {name}?",
 	"sources.bridge.find": "Find {name} på mit netværk",

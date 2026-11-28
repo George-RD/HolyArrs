@@ -26,6 +26,8 @@
 	"settings.sources.newest": "最新清單",
 	"settings.sources.auto": "自動搜尋",
 	"settings.sources.hand": "手動選資源",
+	"settings.sources.fallback": "僅在其他來源都找不到時",
+	"settings.sources.fallbackHint": "僅當其他來源沒有合格的資源或沒有回應時才查詢。節省較小的每日額度。",
 	"settings.sources.media": "媒體",
 	"settings.sources.movies": "電影",
 	"settings.sources.tvShows": "影集",

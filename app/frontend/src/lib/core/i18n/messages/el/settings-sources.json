@@ -26,6 +26,8 @@
 	"settings.sources.newest": "Λίστα νεότερων",
 	"settings.sources.auto": "Αυτόματες αναζητήσεις",
 	"settings.sources.hand": "Επιλογή κυκλοφορίας",
+	"settings.sources.fallback": "Μόνο όταν οι άλλες δεν βρίσκουν τίποτα",
+	"settings.sources.fallbackHint": "Ερωτάται μόνο όταν οι άλλες πηγές δεν έχουν κατάλληλη κυκλοφορία ή δεν απαντούν. Εξοικονομεί ένα μικρό ημερήσιο όριο.",
 	"settings.sources.media": "Πολυμέσα",
 	"settings.sources.movies": "Ταινίες",
 	"settings.sources.tvShows": "Σειρές",

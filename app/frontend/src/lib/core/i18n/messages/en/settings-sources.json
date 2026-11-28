@@ -26,6 +26,8 @@
 	"settings.sources.newest": "Newest list",
 	"settings.sources.auto": "Automatic searches",
 	"settings.sources.hand": "Choose a release",
+	"settings.sources.fallback": "Only when the others find nothing",
+	"settings.sources.fallbackHint": "Asked only when the other Sources have no release that passes, or do not answer. Saves a Source with few searches a day.",
 	"settings.sources.media": "Media",
 	"settings.sources.movies": "Movies",
 	"settings.sources.tvShows": "TV shows",

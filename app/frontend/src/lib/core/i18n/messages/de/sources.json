@@ -86,6 +86,7 @@
 	"sources.uses.auto": "sucht von selbst",
 	"sources.uses.feed": "Liste der Neuesten",
 	"sources.uses.hand": "Suche von Hand",
+	"sources.uses.fallback": "nur wenn die anderen nichts finden",
 	"sources.uses.none": "nicht verwendet",
 	"sources.bridge.removeTitle": "{name} entfernen?",
 	"sources.bridge.find": "{name} in meinem Netzwerk suchen",

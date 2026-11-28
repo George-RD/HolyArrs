@@ -26,6 +26,8 @@
 	"settings.sources.newest": "Lista celor mai noi",
 	"settings.sources.auto": "Căutări automate",
 	"settings.sources.hand": "Alege o lansare",
+	"settings.sources.fallback": "Doar când celelalte nu găsesc nimic",
+	"settings.sources.fallbackHint": "Este întrebată doar când celelalte surse nu au o lansare care trece sau nu răspund. Economisește o cotă zilnică mică.",
 	"settings.sources.media": "Media",
 	"settings.sources.movies": "Filme",
 	"settings.sources.tvShows": "Seriale",

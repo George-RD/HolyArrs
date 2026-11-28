@@ -26,6 +26,8 @@
 	"settings.sources.newest": "புதியவை பட்டியல்",
 	"settings.sources.auto": "தானியங்கித் தேடல்கள்",
 	"settings.sources.hand": "வெளியீட்டைத் தேர்ந்தெடு",
+	"settings.sources.fallback": "மற்றவை எதுவும் கண்டுபிடிக்காதபோது மட்டும்",
+	"settings.sources.fallbackHint": "மற்ற மூலங்களில் தேறும் வெளியீடு இல்லாதபோது அல்லது அவை பதிலளிக்காதபோது மட்டும் கேட்கப்படும். சிறிய தினசரி வரம்பைச் சேமிக்கும்.",
 	"settings.sources.media": "ஊடகம்",
 	"settings.sources.movies": "திரைப்படங்கள்",
 	"settings.sources.tvShows": "தொலைக்காட்சித் தொடர்கள்",

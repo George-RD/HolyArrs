@@ -19,6 +19,7 @@ export interface SourceForm {
 	feed: boolean;
 	auto_search: boolean;
 	hand_search: boolean;
+	fallback: boolean;
 	kinds: string[];
 	min_seeders: number;
 	priority: number;
@@ -70,6 +71,7 @@ export function uses(s: Pick<SourceView, 'use_for'>): string {
 	if (s.use_for?.feed) out.push(t('sources.uses.feed'));
 	if (s.use_for?.auto_search) out.push(t('sources.uses.auto'));
 	if (s.use_for?.hand_search) out.push(t('sources.uses.hand'));
+	if (s.use_for?.fallback && (s.use_for.auto_search || s.use_for.hand_search)) out.push(t('sources.uses.fallback'));
 	return out.length ? out.join(' · ') : t('sources.uses.none');
 }
 
@@ -87,6 +89,7 @@ export function emptyForm(): SourceForm {
 		feed: true,
 		auto_search: true,
 		hand_search: true,
+		fallback: false,
 		kinds: ['movie', 'tv', 'music'],
 		min_seeders: 1,
 		priority: 25,
@@ -121,6 +124,7 @@ export function formFrom(s: SourceView): SourceForm {
 		feed: s.use_for?.feed ?? false,
 		auto_search: s.use_for?.auto_search ?? false,
 		hand_search: s.use_for?.hand_search ?? false,
+		fallback: s.use_for?.fallback ?? false,
 		kinds: s.kinds ?? [],
 		min_seeders: s.min_seeders ?? 0,
 		priority: s.priority,
@@ -190,7 +194,7 @@ export function formBody(f: SourceForm): Record<string, unknown> {
 		protocol: f.format === 'site' ? 'torrent' : f.protocol,
 		url: f.url.trim(),
 		api_key: f.api_key,
-		use_for: { feed: f.feed, auto_search: rss ? false : f.auto_search, hand_search: rss ? false : f.hand_search },
+		use_for: { feed: f.feed, auto_search: rss ? false : f.auto_search, hand_search: rss ? false : f.hand_search, fallback: rss ? false : f.fallback },
 		kinds: f.kinds,
 		min_seeders: f.protocol === 'torrent' ? Number(f.min_seeders) || 0 : 0,
 		priority: Number(f.priority) || 25,

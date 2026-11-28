@@ -32,6 +32,8 @@ export interface SourceUse {
 	feed: boolean;
 	auto_search: boolean;
 	hand_search: boolean;
+	// Asked only when the other Sources had no passing release or no answer.
+	fallback?: boolean;
 }
 
 export interface SourceLimits {

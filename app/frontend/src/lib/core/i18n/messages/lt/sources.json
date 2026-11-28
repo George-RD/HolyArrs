@@ -86,6 +86,7 @@
 	"sources.uses.auto": "ieško pats",
 	"sources.uses.feed": "naujausių sąrašas",
 	"sources.uses.hand": "paieška ranka",
+	"sources.uses.fallback": "tik kai kiti nieko neranda",
 	"sources.uses.none": "nenaudojamas",
 	"sources.bridge.removeTitle": "Pašalinti {name}?",
 	"sources.bridge.find": "Rasti {name} mano tinkle",

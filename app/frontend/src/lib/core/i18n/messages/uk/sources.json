@@ -86,6 +86,7 @@
 	"sources.uses.auto": "шукає саме",
 	"sources.uses.feed": "список найновішого",
 	"sources.uses.hand": "пошук вручну",
+	"sources.uses.fallback": "лише коли інші нічого не знайшли",
 	"sources.uses.none": "не використовується",
 	"sources.bridge.removeTitle": "Видалити {name}?",
 	"sources.bridge.find": "Знайти {name} у моїй мережі",

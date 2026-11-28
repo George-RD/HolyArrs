@@ -86,6 +86,7 @@
 	"sources.uses.auto": "خودش جستجو می‌کند",
 	"sources.uses.feed": "فهرست جدیدترین‌ها",
 	"sources.uses.hand": "جستجوی دستی",
+	"sources.uses.fallback": "فقط وقتی بقیه چیزی پیدا نکنند",
 	"sources.uses.none": "استفاده نمی‌شود",
 	"sources.bridge.removeTitle": "{name} حذف شود؟",
 	"sources.bridge.find": "پیدا کردن {name} در شبکهٔ من",

@@ -86,6 +86,7 @@
 	"sources.uses.auto": "يبحث من تلقاء نفسه",
 	"sources.uses.feed": "قائمة الأحدث",
 	"sources.uses.hand": "بحث يدوي",
+	"sources.uses.fallback": "فقط عندما لا تجد المصادر الأخرى شيئًا",
 	"sources.uses.none": "غير مستخدم",
 	"sources.bridge.removeTitle": "إزالة {name}؟",
 	"sources.bridge.find": "البحث عن {name} في شبكتي",

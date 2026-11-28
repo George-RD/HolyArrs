@@ -86,6 +86,7 @@
 	"sources.uses.auto": "নিজে থেকে খোঁজে",
 	"sources.uses.feed": "সবচেয়ে নতুনের তালিকা",
 	"sources.uses.hand": "হাতে খোঁজা",
+	"sources.uses.fallback": "শুধু অন্যরা কিছু না পেলে",
 	"sources.uses.none": "ব্যবহার হয় না",
 	"sources.bridge.removeTitle": "{name} সরাবেন?",
 	"sources.bridge.find": "আমার নেটওয়ার্কে {name} খুঁজুন",

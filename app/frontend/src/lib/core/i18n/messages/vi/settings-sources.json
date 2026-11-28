@@ -26,6 +26,8 @@
 	"settings.sources.newest": "Danh sách mới nhất",
 	"settings.sources.auto": "Tìm kiếm tự động",
 	"settings.sources.hand": "Chọn bản phát hành",
+	"settings.sources.fallback": "Chỉ khi các nguồn khác không tìm thấy gì",
+	"settings.sources.fallbackHint": "Chỉ được hỏi khi các nguồn khác không có bản phát hành đạt yêu cầu hoặc không trả lời. Tiết kiệm hạn mức hằng ngày nhỏ.",
 	"settings.sources.media": "Media",
 	"settings.sources.movies": "Phim",
 	"settings.sources.tvShows": "Phim bộ",

@@ -390,6 +390,28 @@ func (s *Searcher) Handle(ctx context.Context, r *jobs.Run) error {
 			}
 			all, answered = append(all, more...), max(answered, n)
 		}
+		// Fallback Sources are asked only when the others gave no Release
+		// that passes or none of them answered; their Releases are then
+		// judged with the others'. Without a fallback Source nothing changes.
+		if s.hasFallback(ctx) {
+			need := answered == 0
+			if !need {
+				if err := judge(dedupe(all)); err != nil {
+					return err
+				}
+				need = !anyPassed(vs)
+			}
+			if need {
+				fb, err := s.askFallback(ctx, r, q, handSearch, isShow, ti, c.ver.ID, c.pr.Body.Tags)
+				if err != nil {
+					return err
+				}
+				all = append(all, fb.found...)
+				failures = append(failures, fb.failures...)
+				skipped = append(skipped, fb.skipped...)
+				answered += fb.answered
+			}
+		}
 
 		if reason, data, ok, failed := noAnswer(failures, answered, skipped); ok {
 			if !show && from != mediafiles.SlotHeld {

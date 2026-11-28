@@ -26,6 +26,8 @@
 "settings.sources.newest": "新着リスト",
 "settings.sources.auto": "自動検索",
 "settings.sources.hand": "リリースを自分で選ぶ",
+"settings.sources.fallback": "ほかで見つからないときだけ",
+"settings.sources.fallbackHint": "ほかのソースに条件を満たすリリースがないか、応答がないときだけ問い合わせます。1日の小さな上限を節約できます。",
 "settings.sources.media": "メディア",
 "settings.sources.movies": "映画",
 "settings.sources.tvShows": "TV 番組",

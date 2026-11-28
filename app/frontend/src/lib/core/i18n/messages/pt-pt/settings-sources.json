@@ -26,6 +26,8 @@
 	"settings.sources.newest": "Lista dos mais novos",
 	"settings.sources.auto": "Pesquisas automáticas",
 	"settings.sources.hand": "Escolher um lançamento",
+	"settings.sources.fallback": "Só quando as outras não encontram nada",
+	"settings.sources.fallbackHint": "Só é consultada quando as outras fontes não têm um lançamento que passe ou não respondem. Poupa uma quota diária pequena.",
 	"settings.sources.media": "Multimédia",
 	"settings.sources.movies": "Filmes",
 	"settings.sources.tvShows": "Séries",

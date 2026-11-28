@@ -86,6 +86,7 @@
 	"sources.uses.auto": "meklē pats",
 	"sources.uses.feed": "jaunāko saraksts",
 	"sources.uses.hand": "meklēšana ar roku",
+	"sources.uses.fallback": "tikai tad, ja citi neko neatrod",
 	"sources.uses.none": "netiek izmantots",
 	"sources.bridge.removeTitle": "Noņemt {name}?",
 	"sources.bridge.find": "Atrast {name} manā tīklā",

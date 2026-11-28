@@ -86,6 +86,7 @@
 	"sources.uses.auto": "busca por su cuenta",
 	"sources.uses.feed": "lista de lo más reciente",
 	"sources.uses.hand": "búsqueda manual",
+	"sources.uses.fallback": "solo cuando las demás no encuentran nada",
 	"sources.uses.none": "sin uso",
 	"sources.bridge.removeTitle": "¿Quitar {name}?",
 	"sources.bridge.find": "Buscar {name} en mi red",

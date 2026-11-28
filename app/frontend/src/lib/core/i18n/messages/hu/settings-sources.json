@@ -26,6 +26,8 @@
 	"settings.sources.newest": "Legújabbak listája",
 	"settings.sources.auto": "Automatikus keresések",
 	"settings.sources.hand": "Release kiválasztása",
+	"settings.sources.fallback": "Csak ha a többiek nem találnak semmit",
+	"settings.sources.fallbackHint": "Csak akkor kérdezi, ha a többi forrásnak nincs megfelelő release-e, vagy nem válaszolnak. Kíméli a kis napi keretet.",
 	"settings.sources.media": "Média",
 	"settings.sources.movies": "Filmek",
 	"settings.sources.tvShows": "Sorozatok",

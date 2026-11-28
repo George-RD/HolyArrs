@@ -86,6 +86,7 @@
 	"sources.uses.auto": "söker på egen hand",
 	"sources.uses.feed": "nyaste listan",
 	"sources.uses.hand": "sök för hand",
+	"sources.uses.fallback": "bara när de andra inte hittar något",
 	"sources.uses.none": "används inte",
 	"sources.bridge.removeTitle": "Ta bort {name}?",
 	"sources.bridge.find": "Hitta {name} i mitt nätverk",

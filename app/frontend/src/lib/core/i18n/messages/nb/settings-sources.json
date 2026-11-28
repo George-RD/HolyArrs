@@ -26,6 +26,8 @@
   "settings.sources.newest": "Nyeste-liste",
   "settings.sources.auto": "Automatiske søk",
   "settings.sources.hand": "Velg en utgivelse",
+  "settings.sources.fallback": "Bare når de andre ikke finner noe",
+  "settings.sources.fallbackHint": "Spørres bare når de andre kildene ikke har en utgivelse som består, eller ikke svarer. Sparer en liten dagskvote.",
   "settings.sources.media": "Medier",
   "settings.sources.movies": "Filmer",
   "settings.sources.tvShows": "TV-serier",

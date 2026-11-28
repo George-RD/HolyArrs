@@ -86,6 +86,7 @@
 	"sources.uses.auto": "caută singură",
 	"sources.uses.feed": "lista celor mai noi",
 	"sources.uses.hand": "căutare manuală",
+	"sources.uses.fallback": "doar când celelalte nu găsesc nimic",
 	"sources.uses.none": "nefolosită",
 	"sources.bridge.removeTitle": "Elimini {name}?",
 	"sources.bridge.find": "Caută {name} în rețeaua mea",

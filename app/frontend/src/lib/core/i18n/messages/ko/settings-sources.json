@@ -26,6 +26,8 @@
 	"settings.sources.newest": "최신 목록",
 	"settings.sources.auto": "자동 검색",
 	"settings.sources.hand": "릴리스 직접 고르기",
+	"settings.sources.fallback": "다른 곳에서 못 찾을 때만",
+	"settings.sources.fallbackHint": "다른 소스에 통과하는 릴리스가 없거나 응답이 없을 때만 묻습니다. 적은 하루 한도를 아낄 수 있습니다.",
 	"settings.sources.media": "미디어",
 	"settings.sources.movies": "영화",
 	"settings.sources.tvShows": "TV 시리즈",

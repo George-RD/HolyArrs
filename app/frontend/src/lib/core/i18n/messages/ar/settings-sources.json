@@ -26,6 +26,8 @@
 	"settings.sources.newest": "قائمة الأحدث",
 	"settings.sources.auto": "عمليات البحث التلقائية",
 	"settings.sources.hand": "اختيار إصدار",
+	"settings.sources.fallback": "فقط عندما لا تجد المصادر الأخرى شيئًا",
+	"settings.sources.fallbackHint": "يُسأل فقط عندما لا يكون لدى المصادر الأخرى إصدار مقبول أو لا تجيب. يوفّر حصة يومية صغيرة.",
 	"settings.sources.media": "الوسائط",
 	"settings.sources.movies": "أفلام",
 	"settings.sources.tvShows": "مسلسلات",

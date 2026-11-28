@@ -26,6 +26,8 @@
 	"settings.sources.newest": "Най-нов списък",
 	"settings.sources.auto": "Автоматични търсения",
 	"settings.sources.hand": "Избор на релийз",
+	"settings.sources.fallback": "Само когато другите не намерят нищо",
+	"settings.sources.fallbackHint": "Пита се само когато другите източници нямат подходящ релийз или не отговарят. Пести малка дневна квота.",
 	"settings.sources.media": "Медия",
 	"settings.sources.movies": "Филми",
 	"settings.sources.tvShows": "Сериали",

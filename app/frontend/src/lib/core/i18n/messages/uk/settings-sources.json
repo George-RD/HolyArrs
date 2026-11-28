@@ -26,6 +26,8 @@
 	"settings.sources.newest": "Списку найновішого",
 	"settings.sources.auto": "Автоматичного пошуку",
 	"settings.sources.hand": "Вибору релізу",
+	"settings.sources.fallback": "Лише коли інші нічого не знайшли",
+	"settings.sources.fallbackHint": "Запитується лише тоді, коли інші джерела не мають придатного релізу або не відповідають. Береже невеликий денний ліміт.",
 	"settings.sources.media": "Медіа",
 	"settings.sources.movies": "Фільми",
 	"settings.sources.tvShows": "Серіали",

@@ -26,6 +26,8 @@
 	"settings.sources.newest": "सबसे नई सूची",
 	"settings.sources.auto": "अपने-आप होने वाली खोज",
 	"settings.sources.hand": "रिलीज़ ख़ुद चुनें",
+	"settings.sources.fallback": "केवल तब, जब बाकी कुछ न पाएँ",
+	"settings.sources.fallbackHint": "केवल तब पूछा जाता है जब बाकी सोर्स के पास पास होने वाली रिलीज़ न हो या वे जवाब न दें। छोटी दैनिक सीमा बचाता है।",
 	"settings.sources.media": "मीडिया",
 	"settings.sources.movies": "फ़िल्में",
 	"settings.sources.tvShows": "टीवी शो",

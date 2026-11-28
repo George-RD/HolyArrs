@@ -253,6 +253,7 @@
 				{#if form.format !== 'rss'}
 					<label class="checkline"><input type="checkbox" bind:checked={form.auto_search} /><span><b>{t('settings.sources.auto')}</b></span></label>
 					<label class="checkline"><input type="checkbox" bind:checked={form.hand_search} /><span><b>{t('settings.sources.hand')}</b></span></label>
+					<label class="checkline"><input type="checkbox" bind:checked={form.fallback} /><span><b>{t('settings.sources.fallback')}</b><br /><span class="hint">{t('settings.sources.fallbackHint')}</span></span></label>
 				{/if}
 			</fieldset>
 			<fieldset class="group">

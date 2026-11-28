@@ -26,6 +26,8 @@
 	"settings.sources.newest": "Zoznam najnovších",
 	"settings.sources.auto": "Automatické vyhľadávania",
 	"settings.sources.hand": "Výber vydania",
+	"settings.sources.fallback": "Len keď ostatné nič nenájdu",
+	"settings.sources.fallbackHint": "Pýta sa len vtedy, keď ostatné zdroje nemajú vyhovujúce vydanie alebo neodpovedajú. Šetrí malý denný limit.",
 	"settings.sources.media": "Médiá",
 	"settings.sources.movies": "Filmy",
 	"settings.sources.tvShows": "Seriály",

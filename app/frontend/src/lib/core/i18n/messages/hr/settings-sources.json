@@ -26,6 +26,8 @@
 	"settings.sources.newest": "Popis najnovijih",
 	"settings.sources.auto": "Automatske pretrage",
 	"settings.sources.hand": "Odabir izdanja",
+	"settings.sources.fallback": "Samo kad ostali ništa ne nađu",
+	"settings.sources.fallbackHint": "Pita se samo kad ostali izvori nemaju odgovarajuće izdanje ili ne odgovaraju. Čuva malu dnevnu kvotu.",
 	"settings.sources.media": "Mediji",
 	"settings.sources.movies": "Filmovi",
 	"settings.sources.tvShows": "Serije",

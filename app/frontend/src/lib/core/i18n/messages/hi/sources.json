@@ -86,6 +86,7 @@
 	"sources.uses.auto": "ख़ुद खोजता है",
 	"sources.uses.feed": "सबसे नई सूची",
 	"sources.uses.hand": "हाथ से खोज",
+	"sources.uses.fallback": "केवल तब, जब बाकी कुछ न पाएँ",
 	"sources.uses.none": "इस्तेमाल नहीं होता",
 	"sources.bridge.removeTitle": "{name} हटाएँ?",
 	"sources.bridge.find": "मेरे नेटवर्क पर {name} खोजें",

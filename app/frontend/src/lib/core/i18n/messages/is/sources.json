@@ -86,6 +86,7 @@
 	"sources.uses.auto": "leitar sjálf",
 	"sources.uses.feed": "nýjasti listi",
 	"sources.uses.hand": "leita í höndunum",
+	"sources.uses.fallback": "aðeins þegar hinir finna ekkert",
 	"sources.uses.none": "ekki notað",
 	"sources.bridge.removeTitle": "Fjarlægja {name}?",
 	"sources.bridge.find": "Finna {name} á netinu mínu",

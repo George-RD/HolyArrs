@@ -26,6 +26,8 @@
 	"settings.sources.newest": "Uusimpien lista",
 	"settings.sources.auto": "Automaattiset haut",
 	"settings.sources.hand": "Valitse julkaisu",
+	"settings.sources.fallback": "Vain kun muut eivät löydä mitään",
+	"settings.sources.fallbackHint": "Kysytään vain, kun muilla lähteillä ei ole kelpaavaa julkaisua tai ne eivät vastaa. Säästää pientä päiväkiintiötä.",
 	"settings.sources.media": "Media",
 	"settings.sources.movies": "Elokuvat",
 	"settings.sources.tvShows": "Sarjat",

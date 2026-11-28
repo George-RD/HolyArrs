@@ -86,6 +86,7 @@
 	"sources.uses.auto": "hakee itsenäisesti",
 	"sources.uses.feed": "uusimpien lista",
 	"sources.uses.hand": "haku käsin",
+	"sources.uses.fallback": "vain kun muut eivät löydä mitään",
 	"sources.uses.none": "ei käytössä",
 	"sources.bridge.removeTitle": "Poistetaanko {name}?",
 	"sources.bridge.find": "Etsi {name} verkostani",

@@ -86,6 +86,7 @@
 	"sources.uses.auto": "αναζητά μόνη της",
 	"sources.uses.feed": "λίστα νεότερων",
 	"sources.uses.hand": "αναζήτηση με το χέρι",
+	"sources.uses.fallback": "μόνο όταν οι άλλες δεν βρίσκουν τίποτα",
 	"sources.uses.none": "δεν χρησιμοποιείται",
 	"sources.bridge.removeTitle": "Αφαίρεση του {name};",
 	"sources.bridge.find": "Εύρεση του {name} στο δίκτυό μου",

@@ -86,6 +86,7 @@
 	"sources.uses.auto": "자동 검색",
 	"sources.uses.feed": "최신 목록",
 	"sources.uses.hand": "직접 검색",
+	"sources.uses.fallback": "다른 곳에서 못 찾을 때만",
 	"sources.uses.none": "사용 안 함",
 	"sources.bridge.removeTitle": "{name}을(를) 제거할까요?",
 	"sources.bridge.find": "내 네트워크에서 {name} 찾기",

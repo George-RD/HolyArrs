@@ -26,6 +26,8 @@
 	"settings.sources.newest": "Llista del més nou",
 	"settings.sources.auto": "Cerques automàtiques",
 	"settings.sources.hand": "Tria un llançament",
+	"settings.sources.fallback": "Només quan els altres no troben res",
+	"settings.sources.fallbackHint": "Només es consulta quan les altres fonts no tenen cap llançament que passi o no responen. Estalvia una quota diària petita.",
 	"settings.sources.media": "Mitjans",
 	"settings.sources.movies": "Pel·lícules",
 	"settings.sources.tvShows": "Sèries de TV",

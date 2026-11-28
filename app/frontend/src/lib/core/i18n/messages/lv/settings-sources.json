@@ -26,6 +26,8 @@
 	"settings.sources.newest": "Jaunāko saraksts",
 	"settings.sources.auto": "Automātiskas meklēšanas",
 	"settings.sources.hand": "Izvēlēties izlaidumu",
+	"settings.sources.fallback": "Tikai tad, ja citi neko neatrod",
+	"settings.sources.fallbackHint": "Jautā tikai tad, ja citiem avotiem nav derīga izlaiduma vai tie neatbild. Taupa nelielu dienas limitu.",
 	"settings.sources.media": "Mediji",
 	"settings.sources.movies": "Filmas",
 	"settings.sources.tvShows": "TV seriāli",

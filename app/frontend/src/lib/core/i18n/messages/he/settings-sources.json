@@ -26,6 +26,8 @@
 	"settings.sources.newest": "רשימת החדשים",
 	"settings.sources.auto": "חיפושים אוטומטיים",
 	"settings.sources.hand": "בחירת ריליז",
+	"settings.sources.fallback": "רק כשהאחרים לא מוצאים כלום",
+	"settings.sources.fallbackHint": "נשאל רק כשלמקורות האחרים אין ריליז שעובר או שהם לא עונים. חוסך מכסה יומית קטנה.",
 	"settings.sources.media": "מדיה",
 	"settings.sources.movies": "סרטים",
 	"settings.sources.tvShows": "סדרות",

@@ -26,6 +26,8 @@
 	"settings.sources.newest": "Daftar terbaru",
 	"settings.sources.auto": "Pencarian otomatis",
 	"settings.sources.hand": "Pilih rilis",
+	"settings.sources.fallback": "Hanya jika yang lain tidak menemukan apa pun",
+	"settings.sources.fallbackHint": "Ditanya hanya jika Sumber lain tidak punya rilis yang lolos atau tidak menjawab. Menghemat jatah harian yang kecil.",
 	"settings.sources.media": "Media",
 	"settings.sources.movies": "Film",
 	"settings.sources.tvShows": "Serial TV",

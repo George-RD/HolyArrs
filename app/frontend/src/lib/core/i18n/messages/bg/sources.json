@@ -86,6 +86,7 @@
 	"sources.uses.auto": "търси само",
 	"sources.uses.feed": "най-нов списък",
 	"sources.uses.hand": "търсене на ръка",
+	"sources.uses.fallback": "само когато другите не намерят нищо",
 	"sources.uses.none": "не се ползва",
 	"sources.bridge.removeTitle": "Да се премахне ли {name}?",
 	"sources.bridge.find": "Намери {name} в моята мрежа",

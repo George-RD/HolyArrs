@@ -26,6 +26,8 @@
 	"settings.sources.newest": "Listahan ng pinakabago",
 	"settings.sources.auto": "Mga awtomatikong paghahanap",
 	"settings.sources.hand": "Pumili ng release",
+	"settings.sources.fallback": "Kapag walang nahanap ang iba lamang",
+	"settings.sources.fallbackHint": "Tinatanong lamang kapag walang pumapasang release ang ibang Source o hindi sila sumasagot. Nakakatipid sa maliit na pang-araw-araw na limit.",
 	"settings.sources.media": "Media",
 	"settings.sources.movies": "Mga Pelikula",
 	"settings.sources.tvShows": "Mga TV show",

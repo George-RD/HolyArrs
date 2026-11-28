@@ -86,6 +86,7 @@
 	"sources.uses.auto": "מחפש בעצמו",
 	"sources.uses.feed": "רשימת החדשים",
 	"sources.uses.hand": "חיפוש ידני",
+	"sources.uses.fallback": "רק כשהאחרים לא מוצאים כלום",
 	"sources.uses.none": "לא בשימוש",
 	"sources.bridge.removeTitle": "להסיר את {name}?",
 	"sources.bridge.find": "חיפוש {name} ברשת שלי",

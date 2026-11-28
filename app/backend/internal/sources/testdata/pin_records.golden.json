@@ -55,7 +55,8 @@
     "UseFor": {
       "feed": true,
       "auto_search": true,
-      "hand_search": true
+      "hand_search": true,
+      "fallback": false
     },
     "Kinds": [
       "movie",

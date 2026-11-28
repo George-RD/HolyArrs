@@ -86,6 +86,7 @@
 "sources.uses.auto": "hľadá sám",
 "sources.uses.feed": "zoznam najnovších",
 "sources.uses.hand": "ručné hľadanie",
+"sources.uses.fallback": "len keď ostatné nič nenájdu",
 "sources.uses.none": "nepoužíva sa",
 "sources.bridge.removeTitle": "Odstrániť {name}?",
 	"sources.bridge.find": "Nájsť {name} v mojej sieti",

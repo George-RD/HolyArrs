@@ -26,6 +26,8 @@
 	"settings.sources.newest": "En yeniler listesi",
 	"settings.sources.auto": "Otomatik aramalar",
 	"settings.sources.hand": "Sürüm adayı seç",
+	"settings.sources.fallback": "Yalnızca diğerleri bir şey bulamazsa",
+	"settings.sources.fallbackHint": "Yalnızca diğer kaynaklarda geçen bir sürüm yoksa ya da yanıt vermezlerse sorulur. Küçük günlük kotayı korur.",
 	"settings.sources.media": "Medya",
 	"settings.sources.movies": "Filmler",
 	"settings.sources.tvShows": "Diziler",
