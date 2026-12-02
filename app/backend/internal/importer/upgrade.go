@@ -133,7 +133,12 @@ func checkUpgrade(ctx context.Context, db *sql.DB, sl mediafiles.Slot, ver media
 			langs := append(slices.Clone(u.rules.Language.Wanted), NameLanguages(plan[i].SourceFile)...)
 			langs = append(langs, releasename.Parse(u.relName, releasename.Hints{}).Languages...)
 			if why := heldWhy(facts, minutes, original, langs); why != "" {
-				u.copyWhy = why
+				if why == firstAudioWhy(facts, original, langs) && dubOnly(facts, original, langs) {
+					// No track in the Title's language: turn the Release down and look again.
+					u.lie = why
+				} else {
+					u.copyWhy = why
+				}
 				plan[i].Method, plan[i].TargetPath = "refuse", ""
 				plan[i].Why = append(plan[i].Why, why)
 				continue

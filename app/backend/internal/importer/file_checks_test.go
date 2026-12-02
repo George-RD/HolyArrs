@@ -45,3 +45,32 @@ func TestHeldWhy(t *testing.T) {
 		}
 	}
 }
+
+// Only a copy whose tagged audio holds neither the Title's language nor a
+// wanted one is turned down outright.
+func TestDubOnly(t *testing.T) {
+	f := func(unknown bool, langs ...string) map[string]any {
+		return map[string]any{"audio_languages": langs, "audio_unknown": unknown}
+	}
+	cases := []struct {
+		name     string
+		facts    map[string]any
+		original string
+		wanted   []string
+		want     bool
+	}{
+		{"Dutch only on an English film", f(false, "nl"), "en", nil, true},
+		{"Dutch first, English after", f(false, "nl", "en"), "en", nil, false},
+		{"Dutch only, Dutch wanted", f(false, "nl"), "en", []string{"nl"}, false},
+		{"some tracks untagged", f(true, "nl"), "en", nil, false},
+		{"no audio read", f(true), "en", nil, false},
+		{"title language unknown", f(false, "nl"), "", nil, false},
+		{"original language", f(false, "ko"), "ko", nil, false},
+		{"no facts", nil, "en", nil, false},
+	}
+	for _, c := range cases {
+		if got := dubOnly(c.facts, c.original, c.wanted); got != c.want {
+			t.Errorf("%s: dubOnly = %v, want %v", c.name, got, c.want)
+		}
+	}
+}
