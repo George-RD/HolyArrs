@@ -22,7 +22,8 @@ const (
 // person's look before import: no video track, a play length far from the
 // Title's, or a first audio track in a language the Title doesn't use.
 // Like the old apps, such a file is not turned down; the download waits in
-// Review, where it can be imported anyway or turned down.
+// Review, where it can be imported anyway or turned down. The one exception
+// is a copy with no audio in the Title's language at all (dubOnly).
 // "" when nothing is off or when a fact is unknown.
 func heldWhy(facts map[string]any, minutes int, original string, wanted []string) string {
 	if facts == nil {
@@ -41,10 +42,39 @@ func heldWhy(facts map[string]any, minutes int, original string, wanted []string
 			return fmt.Sprintf("it plays %d min but the title runs %d min; check it is the right one", (secs+30)/60, minutes)
 		}
 	}
+	return firstAudioWhy(facts, original, wanted)
+}
+
+// firstAudioWhy is heldWhy's last check: the first audio track is in a
+// language that is neither the Title's nor a wanted one. "" when it fits or
+// a language is unknown.
+func firstAudioWhy(facts map[string]any, original string, wanted []string) string {
 	first, _ := facts["first_audio_language"].(string)
 	original = strings.ToLower(strings.TrimSpace(original))
 	if first != "" && original != "" && first != original && !slices.Contains(wanted, first) {
 		return fmt.Sprintf("the first audio track is %s, not the title's %s", strings.ToUpper(first), strings.ToUpper(original))
 	}
 	return ""
+}
+
+// dubOnly reports whether every audio track is tagged and none is in the
+// Title's language or a wanted one. Such a copy is never the right one: its
+// Release is turned down and the Slot looks again, so the next search does
+// not send the same Release. A copy that also has the Title's language (a dub
+// first, the original after it) still waits in Review.
+func dubOnly(facts map[string]any, original string, wanted []string) bool {
+	if facts == nil || facts["audio_unknown"] != false {
+		return false
+	}
+	original = strings.ToLower(strings.TrimSpace(original))
+	langs := stringList(facts["audio_languages"])
+	if original == "" || len(langs) == 0 {
+		return false
+	}
+	for _, l := range langs {
+		if l == original || slices.Contains(wanted, l) {
+			return false
+		}
+	}
+	return true
 }
